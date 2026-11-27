@@ -1,5 +1,6 @@
 export type Mode='melody'|'harmony'; export type Difficulty='easy'|'normal'|'hard'|'expert';
-export type Board={mode:Mode;size:number;seed:number;difficulty:Difficulty;solutions:number[][];waypoints:number[];pairs:number[][]};
+export type Rule='silence'|'resonance'|'bridge'|'wormhole'|'echo';
+export type Board={rule?:Rule;id?:string;blocked?:number[];resonance?:number[][];bridges?:number[];portals?:number[][];echo?:{axis:'vertical'|'horizontal';tracks:number[]};verificationNodes?:number;mode:Mode;size:number;seed:number;difficulty:Difficulty;solutions:number[][];waypoints:number[];pairs:number[][]};
 export type Paths=number[][];
 export const difficulties:Difficulty[]=['easy','normal','hard','expert'];
 export const difficultyLabels={easy:'Easy',normal:'Normal',hard:'Hard',expert:'Expert'};

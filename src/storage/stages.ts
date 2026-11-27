@@ -12,3 +12,7 @@ export function finishStage(completed:number,stage:number,practice:boolean):numb
 
 // A resumed or imported puzzle belongs to the current stage, not its obsolete source stage.
 export function sessionStage(completed:number):number{return nextStage(completed)}
+
+// Challenge progression is independent of free play and survives deletion of collection entries.
+export function recoverChallenge(saved:unknown,entries:readonly {challengeRound?:number;practice?:boolean}[]):number{return entries.reduce((max,e)=>!e.practice&&validStage(e.challengeRound)?Math.max(max,Math.min(e.challengeRound,MAX_STAGE-1)):max,completedCount(saved))}
+export function challengeDifficulty(round:number):'easy'|'normal'|'hard'|'expert'{return round<=2?'easy':round<=4?'normal':round<=6?'hard':'expert'}

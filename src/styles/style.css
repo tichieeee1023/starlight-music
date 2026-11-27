@@ -110,3 +110,11 @@ small{font-size:12px;color:var(--muted)}input:focus-visible{outline:2px solid va
 #listening .listening-controls .audio-transport.single-track{grid-template-columns:44px 56px 44px;justify-content:center;column-gap:18px}
 #listening .audio-transport.single-track #listen-play{grid-column:2;grid-row:1}
 #listening .audio-transport.single-track #listen-loop{grid-column:3;grid-row:1}
+
+.challenge-start{margin-top:12px;padding-top:12px;border-top:1px solid #f6dfaa24;display:grid;gap:5px}.challenge-start button{width:100%;min-height:44px;color:var(--gold);border-color:#f6dfaa65;background:#f6dfaa0c}.challenge-start small{font-size:11px;opacity:.85;text-align:center}
+/* Special challenge arrival: compact status, no blocking overlay. */
+#puzzle[data-rule]:not([data-rule=""]) .stage-label{color:#e1ccfa;text-shadow:0 0 12px #c8a7ff66}
+#puzzle[data-rule]:not([data-rule=""]) #board{border-color:#c7b0eb66}
+#puzzle.special-arrival #board{animation:special-arrival 1.2s ease-out both}
+@keyframes special-arrival{0%{filter:brightness(1.35);box-shadow:0 0 28px #c7a6f977}100%{filter:brightness(1);box-shadow:0 0 0 transparent}}
+@media(prefers-reduced-motion:reduce){#puzzle.special-arrival #board{animation:none}}
