@@ -1,0 +1,2 @@
+import {Board,Mode} from './common/types.js';
+export function tutorial(mode:Mode):Board{const p=[0,1,2,3,7,6,5,4,8,9,10,11,15,14,13,12];const solutions=mode==='melody'?[p]:[p.slice(0,5),p.slice(5,10),p.slice(10)];return {mode,size:4,seed:mode==='melody'?31001:31002,difficulty:'easy',solutions,waypoints:mode==='melody'?[0,2,3,6,4,9,11,14,12]:[],pairs:mode==='harmony'?solutions.map(x=>[x[0],x.at(-1)!]):[]}}

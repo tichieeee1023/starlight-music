@@ -1,0 +1,1 @@
+import {Mode,Difficulty} from './common/types.js';import {melody} from './melody/generator.js';import {harmony} from './harmony/generator.js';export function generate(mode:Mode,difficulty:Difficulty,seed=Date.now()^Math.floor(Math.random()*1e9)){return mode==='melody'?melody(seed,difficulty):harmony(seed,difficulty)}

@@ -1,0 +1,32 @@
+{
+  "name": "별빛 선율",
+  "short_name": "별빛 선율",
+  "start_url": "./",
+  "display": "standalone",
+  "theme_color": "#151b32",
+  "background_color": "#151b32",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "id": "./",
+  "scope": "./",
+  "lang": "ko",
+  "description": "별빛을 이어 음악을 완성하는 힐링 퍼즐"
+}

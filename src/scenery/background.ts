@@ -1,0 +1,1 @@
+import {scenery} from './catalog.js';export function chooseScene(){const s=scenery[Math.floor(Math.random()*scenery.length)],m=['dusk','dawn','night'][Math.floor(Math.random()*3)];return {scene:`${s.id}-${m}`,sceneName:s.name}}export function sceneURL(id:string){return `./backgrounds/${id}.webp`}
